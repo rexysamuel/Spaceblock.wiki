@@ -1,4 +1,4 @@
-![Home - Spaceblock](https://i.imgur.com/3X3GPsz.png)
+![Home - Spaceblock](https://i.imgur.com/xC4JYLn.png)
 
 Welcome to the official Centra Network - Spaceblock wiki page. Navigate to pages using the categories and hyperlinks below. For more information, please visit [Official Centra Network Website](centranetwork.net).
 
