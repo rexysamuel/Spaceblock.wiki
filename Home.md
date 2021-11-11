@@ -2,7 +2,7 @@
 
 Welcome to the official Centra Network - Spaceblock wiki page. Navigate to pages using the categories and hyperlinks below. For more information, please visit [Official Centra Network Website](centranetwork.net).
 
-### Important Links
+## Important Links
 * [Website](centranetwork.net)
 * [Store](store.centranetwork.net)
 * [Facebook Official Group](https://www.facebook.com/groups/CentraNetwork)
@@ -11,11 +11,11 @@ Welcome to the official Centra Network - Spaceblock wiki page. Navigate to pages
 * [Instagram](https://www.instagram.com/centranetwork/)
 * [YouTube](https://bit.ly/YouTube_CN2)
 
-### Getting Started
+## Getting Started
 * [Using the resource pack](https://github.com/rexysamuel/Spaceblock/wiki/Resource-Pack)
-* [Commands and Permissions]()
+* [Commands](https://github.com/rexysamuel/Spaceblock/wiki/Commands)
 
-### Tutorials and Features
+## Tutorials and Features
 * [Creating Space Station]()
 * [Custom items]()
 * [Custom enchantments]()
