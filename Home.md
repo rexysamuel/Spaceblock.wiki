@@ -12,7 +12,7 @@ Welcome to the official Centra Network - Spaceblock wiki page. Navigate to pages
 * [YouTube](https://bit.ly/YouTube_CN2)
 
 ### Getting Started
-* [Using the resource pack]()
+* [Using the resource pack](https://github.com/rexysamuel/Spaceblock/wiki/Resource-Pack)
 * [Commands and Permissions]()
 
 ### Tutorials and Features
