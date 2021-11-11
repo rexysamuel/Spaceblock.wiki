@@ -17,7 +17,7 @@ Welcome to the official Centra Network - Spaceblock wiki page. Navigate to pages
 
 ## Tutorials and Features
 * [Creating Space Station]()
-* [Custom items]()
-* [Custom enchantments]()
-* [Custom mobs]()
-* [Effects of space exposure]()
+* [Custom Items]()
+* [Custom Enchantments]()
+* [Custom Mobs]()
+* [Effects of Space Exposure](https://github.com/rexysamuel/Spaceblock/wiki/Effects-of-Space-Exposure)
