@@ -3,9 +3,11 @@ Spaceblock has a custom resource pack that does not need to be installed, as the
 ## For Automatic Installation:
 
 1. Open your multiplayer server list Minecraft, click Centra Network server, and click **Edit**.
+
 ![Tutorial Resource Pack - 1](https://i.imgur.com/KE29kV3.png)
 
 2. Click the **Server Resource Packs** button until its shows up as **Enabled**.
+
 ![Tutorial Resource Pack - 2](https://i.imgur.com/srXnpsa.png)
 
 3. Click **Done** and join Centra Network. The resource pack will automatically be installed when you join the server.
