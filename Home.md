@@ -13,7 +13,7 @@ Welcome to the official Centra Network - Spaceblock wiki page. Navigate to pages
 
 ## Getting Started
 * [Using the Resource Pack](https://github.com/rexysamuel/Spaceblock/wiki/Resource-Pack)
-* [Basic Commands](https://github.com/rexysamuel/Spaceblock/wiki/Commands)
+* [Basic Commands](https://github.com/rexysamuel/Spaceblock/wiki/Basic-Commands)
 
 ## Tutorials and Features
 * [Creating Space Station](https://github.com/rexysamuel/Spaceblock/wiki/Creating-Space-Station)
